@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Quick Coffee Shop</title>
+</head>
+<body>
+    <h2>Order a Quick Coffee</h2>
+    <form action="/submit-order" method="post">
+        
+        <p>
+            <label for="drink">Coffee:</label>
+            <select name="drink" id="drink">
+                <option value="Latte">Latte</option>
+                <option value="Cappuccino">Cappuccino</option>
+                <option value="Americano">Americano</option>
+                <option value="Espresso">Espresso</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="size">Size:</label>
+            <select name="size" id="size">
+                <option value="Small">Small</option>
+                <option value="Medium">Medium</option>
+                <option value="Large">Large</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="milk">Milk:</label>
+            <select name="milk" id="milk">
+                <option value="Whole">Whole Milk</option>
+                <option value="Oat">Oat Milk</option>
+                <option value="Almond">Almond Milk</option>
+                <option value="None">No Milk</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="sweetness">Sweetness:</label>
+            <select name="sweetness" id="sweetness">
+                <option value="Regular">Regular</option>
+                <option value="Less Sweet">Less Sweet</option>
+                <option value="Unsweetened">Unsweetened</option>
+            </select>
+        </p>
+
+        <button type="submit">Submit Order</button>
+    </form>
+</body>
+</html>

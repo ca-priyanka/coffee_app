@@ -1,0 +1,20 @@
+# apiVersion: apps/v1
+# kind: Deployment
+# metadata:
+#   name: coffee-deployment
+# spec:
+#   replicas: 4
+#   selector:
+#     matchLabels:
+#       app: coffee
+#   template:
+#     metadata:
+#       labels:
+#         app: coffee
+#     spec:
+#       containers:
+#         - name: coffee
+#           image: coffee:latest
+#           imagePullPolicy: Never
+#           ports:
+#             - containerPort: 8000
